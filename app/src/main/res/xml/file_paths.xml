@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<paths>
-    <cache-path name="shared_pdfs" path="exports/" />
-    <cache-path name="sample_pdfs" path="workspace/" />
-    <external-path name="external_documents" path="Document/FastPdf/" />
-    <external-path name="external_docs_plural" path="Documents/FastPdf/" />
-</paths>

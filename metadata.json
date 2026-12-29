@@ -1,6 +1,0 @@
-{
-  "name": "FastPdf",
-  "description": "Editor PDF ringan, cepat, dan tajam tanpa rasterisasi dengan dukungan font TTF/OTF tertanam dan penggantian gambar lossless.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
