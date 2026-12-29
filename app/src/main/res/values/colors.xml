@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="obsidian_bg">#090A0F</color>
+    <color name="obsidian_surface">#13151E</color>
+    <color name="pulse_coral">#FF4D5A</color>
+    <color name="ice_cyan">#4CE0D2</color>
+    <color name="ic_launcher_background">#0E101C</color>
+</resources>
