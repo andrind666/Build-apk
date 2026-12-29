@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MusicFast</string>
+    <string name="tagline">Direct audio streaming, fast &amp; light</string>
+
+    <!-- Navigation -->
+    <string name="nav_discover">Search</string>
+    <string name="nav_library">Library</string>
+
+    <!-- Search Screen -->
+    <string name="search_hint">Search songs, artists, albums…</string>
+    <string name="search_clear">Clear search</string>
+    <string name="search_action">Search</string>
+    <string name="search_results_title">Results</string>
+    <string name="search_results_count">%1$d tracks</string>
+    <string name="search_empty_title">Find your next track</string>
+    <string name="search_empty_subtitle">Search YouTube Music directly in any language or script.</string>
+    <string name="search_no_results_title">No tracks found</string>
+    <string name="search_no_results_subtitle">Try another song title, artist name, or mood keyword.</string>
+    <string name="recent_searches">Recent searches</string>
+    <string name="clear_history">Clear</string>
+    <string name="explore_moods">Quick vibes</string>
+    <string name="filter_songs">Songs</string>
+    <string name="filter_all">All</string>
+    <string name="region_badge">%1$s • %2$s</string>
+
+    <!-- Mood / Genre Chips -->
+    <string name="chip_pop">Pop</string>
+    <string name="chip_lofi">Lo-Fi</string>
+    <string name="chip_acoustic">Acoustic</string>
+    <string name="chip_jpop">J-Pop</string>
+    <string name="chip_kpop">K-Pop</string>
+    <string name="chip_jazz">Jazz</string>
+    <string name="chip_electronic">Electronic</string>
+    <string name="chip_instrumental">Instrumental</string>
+
+    <!-- Library Screen -->
+    <string name="library_title">Your Library</string>
+    <string name="library_tab_favorites">Favorites</string>
+    <string name="library_tab_recent">Recent</string>
+    <string name="favorites_empty_title">No favorites yet</string>
+    <string name="favorites_empty_subtitle">Tap the heart icon on any song to save it on your device.</string>
+    <string name="recent_empty_title">Nothing played yet</string>
+    <string name="recent_empty_subtitle">Songs you listen to will appear here for quick replay.</string>
+    <string name="favorites_count">%1$d saved</string>
+    <string name="recent_count">%1$d played</string>
+    <string name="play_all">Play all</string>
+    <string name="remove_favorite">Remove from favorites</string>
+    <string name="add_favorite">Add to favorites</string>
+
+    <!-- Player Controls -->
+    <string name="cd_play">Play</string>
+    <string name="cd_pause">Pause</string>
+    <string name="cd_previous">Previous track</string>
+    <string name="cd_next">Next track</string>
+    <string name="cd_shuffle">Toggle shuffle</string>
+    <string name="cd_repeat">Change repeat mode</string>
+    <string name="cd_close_player">Minimize player</string>
+    <string name="cd_open_player">Open full player</string>
+    <string name="cd_queue">Open up next queue</string>
+    <string name="cd_album_art">Album artwork for %1$s</string>
+    <string name="cd_hero_art">MusicFast soundwave artwork</string>
+    <string name="cd_add_to_queue">Add to queue</string>
+    <string name="now_playing">Now Playing</string>
+    <string name="up_next">Up Next</string>
+    <string name="queue_empty">Your queue is empty</string>
+    <string name="queue_count">%1$d in queue</string>
+    <string name="loading_stream">Preparing audio stream…</string>
+    <string name="buffering">Buffering…</string>
+    <string name="unknown_artist">Unknown artist</string>
+    <string name="live_stream">LIVE</string>
+    <string name="stream_format_badge">%1$s • %2$d kbps</string>
+    <string name="stream_format_only">%1$s</string>
+    <string name="duration_unknown">--:--</string>
+
+    <!-- Notifications & Permissions -->
+    <string name="notification_channel_name">MusicFast Playback</string>
+    <string name="notification_channel_desc">Media controls for background audio playback</string>
+    <string name="notif_permission_title">Enable playback notifications</string>
+    <string name="notif_permission_desc">Allow notifications so playback controls stay visible on your lock screen.</string>
+    <string name="notif_permission_action">Allow</string>
+
+    <!-- Errors & Messages -->
+    <string name="error_no_internet">No internet connection. Please check your network and try again.</string>
+    <string name="error_search_failed">Search failed. Please try again in a moment.</string>
+    <string name="error_stream_failed">Could not load audio stream for this track.</string>
+    <string name="error_no_audio_stream">No playable audio stream was found for this item.</string>
+    <string name="error_playback_failed">Playback error occurred. Try skipping to the next track.</string>
+    <string name="error_player_unavailable">Audio player service is starting. Please try again.</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="retry">Retry</string>
+    <string name="dismiss">Dismiss</string>
+    <string name="added_to_favorites">Saved to favorites</string>
+    <string name="removed_from_favorites">Removed from favorites</string>
+    <string name="added_to_queue">Added to queue</string>
+    <string name="skip_hint">Skipped unavailable track</string>
+
+    <!-- Locale & About -->
+    <string name="cd_region_info">Search region &amp; language info</string>
+    <string name="region_info_title">Global Extraction Active</string>
+    <string name="region_info_message">MusicFast automatically uses your device language (%1$s) and country (%2$s) with full UTF-8 Unicode support for global search results.</string>
+    <string name="ok">OK</string>
+</resources>

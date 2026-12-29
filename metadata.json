@@ -1,0 +1,6 @@
+{
+  "name": "MusicFast",
+  "description": "Fast, private, ad-free personal music player streaming audio directly from YouTube Music with Media3 background playback, full Unicode support, and multi-language localization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
